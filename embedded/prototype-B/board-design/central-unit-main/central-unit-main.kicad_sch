@@ -13,16 +13,6 @@
 	(lib_symbols)
 	(wire
 		(pts
-			(xy 165.1 63.5) (xy 190.5 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e0fb684-302d-4969-a6c6-5f76e04aa37f")
-	)
-	(wire
-		(pts
 			(xy 101.6 53.34) (xy 127 53.34)
 		)
 		(stroke
@@ -30,16 +20,6 @@
 			(type default)
 		)
 		(uuid "13fbed9d-c0aa-4374-af43-ce804873560b")
-	)
-	(wire
-		(pts
-			(xy 165.1 60.96) (xy 190.5 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c467bae-2811-4606-9363-af23f6e0366b")
 	)
 	(wire
 		(pts
@@ -103,16 +83,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 66.04) (xy 190.5 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86117ff7-f5ff-43ae-b805-909ef2e9066f")
-	)
-	(wire
-		(pts
 			(xy 101.6 58.42) (xy 127 58.42)
 		)
 		(stroke
@@ -120,16 +90,6 @@
 			(type default)
 		)
 		(uuid "b463dd03-57d8-430f-92b3-f6f4a7d1b658")
-	)
-	(wire
-		(pts
-			(xy 165.1 53.34) (xy 190.5 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb7bc99c-30a6-4d9a-b145-dfbfeb6a2623")
 	)
 	(wire
 		(pts
@@ -143,16 +103,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 58.42) (xy 190.5 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d63132b9-2982-4ebb-b73c-55fa746dd842")
-	)
-	(wire
-		(pts
 			(xy 101.6 55.88) (xy 127 55.88)
 		)
 		(stroke
@@ -160,16 +110,6 @@
 			(type default)
 		)
 		(uuid "e0570b14-bdff-4881-8ff1-674a31459e4c")
-	)
-	(wire
-		(pts
-			(xy 165.1 68.58) (xy 190.5 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ecfb56b0-75dc-4dd0-a90c-c18afdfe597b")
 	)
 	(sheet
 		(at 190.5 88.9)
@@ -370,8 +310,8 @@
 		)
 	)
 	(sheet
-		(at 190.5 50.8)
-		(size 25.4 20.32)
+		(at 127 139.7)
+		(size 12.7 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -386,7 +326,7 @@
 		)
 		(uuid "2abe0eec-2be5-4c48-b296-f13a8b7f195a")
 		(property "Sheetname" "Connector"
-			(at 190.5 50.0884 0)
+			(at 127 138.9884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -397,7 +337,7 @@
 			)
 		)
 		(property "Sheetfile" "connector.kicad_sch"
-			(at 190.5 71.7046 0)
+			(at 127 152.9846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -405,66 +345,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "~{JTRST}" output
-			(at 190.5 68.58 180)
-			(uuid "c1ccce92-3b3d-4c28-886c-774c893adf6d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "JTDI" output
-			(at 190.5 63.5 180)
-			(uuid "72e92c9d-d4c7-4ac6-8b05-558a97ee21f3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "JTDO{slash}TRACESWO" input
-			(at 190.5 66.04 180)
-			(uuid "4fcfeda0-e3cf-4330-a4b3-b9027e6994a3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "JTMS{slash}SWDIO" output
-			(at 190.5 58.42 180)
-			(uuid "3402f4c9-205b-499e-9766-9c7731592b02")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "JTCK{slash}SWCLK" output
-			(at 190.5 60.96 180)
-			(uuid "07281ebf-6f5d-4a36-8e44-087068d723a4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "NRST" output
-			(at 190.5 53.34 180)
-			(uuid "48dcffd7-6c9e-4aa4-825c-041922db42e6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(instances
@@ -673,66 +553,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(pin "NRST" input
-			(at 165.1 53.34 0)
-			(uuid "be3492b2-1edb-455b-88e9-ced938e2fb23")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "JTMS{slash}SWDIO" input
-			(at 165.1 58.42 0)
-			(uuid "4172c1f0-ce83-4732-a465-1d4a3962ebfa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "JTCK{slash}SWCLK" input
-			(at 165.1 60.96 0)
-			(uuid "a1151322-c631-4744-834a-be644a9662b0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "JTDI" input
-			(at 165.1 63.5 0)
-			(uuid "9170029c-98e0-4ba5-9186-e515b607d409")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "JTDO{slash}TRACESWO" output
-			(at 165.1 66.04 0)
-			(uuid "52795ada-d620-4b69-afd4-3abd791d4c63")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{JTRST}" input
-			(at 165.1 68.58 0)
-			(uuid "ed35cdc9-7f40-4502-9326-bd419a9edf2d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(pin "I2C1_SDA" bidirectional

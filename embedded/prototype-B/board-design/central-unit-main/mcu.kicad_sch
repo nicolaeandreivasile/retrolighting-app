@@ -11,363 +11,6 @@
 		(comment 1 "Author: Nicolae-Andrei Prodan")
 	)
 	(lib_symbols
-		(symbol "1825910-6:1825910-6"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "S"
-				(at 26.67 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "1825910-6"
-				(at 26.67 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "18259106"
-				(at 26.67 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1308111-1_SWITCHES_CORE_PROGRAM_CATALOG&DocType=Catalog%20Section&DocLang=English&PartCntxt=1825910-6&DocFormat=pdf"
-				(at 26.67 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "Body Features: Product Orientation Vertical | Case Material Nylon | Actuator Force 5.64 OZ | Cover Material PET Film | Actuator Force 160 G | Actuator Color Black | Actuator Material PBT | Actuator Profile Extended | Case Color Black | Configuration Features: Operating Function NO | Ganged With | Support Bracket Without | Switch Feedback Type Tactile | Configuration (Pole-Throw) Single Pole - Single Throw | Number of Actuators Single | ESD Grounding Terminal Without | Contact Features: Contact Base Material"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "5.3"
-				(at 26.67 -394.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "TE Connectivity"
-				(at 26.67 -494.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "1825910-6"
-				(at 26.67 -594.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "650-1825910-6"
-				(at 26.67 -694.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/1825910-6?qs=A6cQTCBcXncisYDS1KbpGA%3D%3D"
-				(at 26.67 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Part Number" "1825910-6"
-				(at 26.67 -894.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/1825910-6/te-connectivity?utm_currency=USD&region=europe"
-				(at 26.67 -994.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "1825910-6_1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 25.4 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "COM_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 0 180)
-					(length 5.08)
-					(name "COM_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "NO_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -2.54 180)
-					(length 5.08)
-					(name "NO_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -2820,6 +2463,170 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -3417,34 +3224,16 @@
 		(uuid "640eec4a-5b59-4708-a917-4f1285849ee0")
 	)
 	(junction
-		(at 52.07 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7105dbae-850b-42b3-bdd6-fc26e5fbab2f")
-	)
-	(junction
-		(at 154.94 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79a11e1e-dac8-44a0-9026-18d0e4202545")
-	)
-	(junction
 		(at 58.42 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8546e07b-6017-4859-a5aa-7885117b45c2")
+		(uuid "6c2a1daf-1348-49ec-8480-7d4207fc4e88")
 	)
 	(junction
 		(at 99.06 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8598293b-4d8e-4f07-abbb-c673e26f3e3e")
-	)
-	(junction
-		(at 86.36 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8c65056c-3745-4d02-9837-7678d84b4f70")
 	)
 	(junction
 		(at 107.95 160.02)
@@ -3507,12 +3296,6 @@
 		(uuid "e890dae4-3d23-4e5e-8e91-3085f7677857")
 	)
 	(junction
-		(at 52.07 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f2a8688e-b2d5-4222-a1ed-76338296a065")
-	)
-	(junction
 		(at 93.98 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3525,6 +3308,10 @@
 	(no_connect
 		(at 198.12 78.74)
 		(uuid "122c3133-4f6d-416d-aa82-41db2ddc4c6f")
+	)
+	(no_connect
+		(at 233.68 83.82)
+		(uuid "202668c1-fcfc-4528-9868-d0a5006cdd1b")
 	)
 	(no_connect
 		(at 233.68 104.14)
@@ -3541,6 +3328,10 @@
 	(no_connect
 		(at 198.12 101.6)
 		(uuid "3969cf25-73b5-4b9d-a448-ba8aeb871cb2")
+	)
+	(no_connect
+		(at 233.68 99.06)
+		(uuid "3b7d12b7-b5d0-46bc-9111-38a277e5fab6")
 	)
 	(no_connect
 		(at 233.68 127)
@@ -3599,6 +3390,14 @@
 		(uuid "afb2e1d4-0520-422c-b0db-ec260978e1ab")
 	)
 	(no_connect
+		(at 233.68 86.36)
+		(uuid "b41285d0-f278-47bd-8190-3f80eafe1289")
+	)
+	(no_connect
+		(at 233.68 81.28)
+		(uuid "b7233382-929a-4bdc-b90f-968247b37303")
+	)
+	(no_connect
 		(at 233.68 63.5)
 		(uuid "be99e000-77d8-49fd-afc3-4532993bb49a")
 	)
@@ -3621,6 +3420,10 @@
 	(no_connect
 		(at 233.68 124.46)
 		(uuid "d1b9df2c-52dc-420c-b542-b140ed578e48")
+	)
+	(no_connect
+		(at 233.68 101.6)
+		(uuid "e0b2f6fd-aa53-4dda-b7f2-96ad8208c703")
 	)
 	(no_connect
 		(at 198.12 93.98)
@@ -3665,16 +3468,6 @@
 			(type default)
 		)
 		(uuid "01793f72-e8dc-4ba9-bb8f-7b2cd7ad0bbd")
-	)
-	(wire
-		(pts
-			(xy 154.94 90.17) (xy 154.94 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "039aab64-281b-412a-9eb8-5859128b2945")
 	)
 	(wire
 		(pts
@@ -3769,16 +3562,6 @@
 	)
 	(wire
 		(pts
-			(xy 19.05 100.33) (xy 16.51 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "163ede36-5751-4496-b437-1c6b54eb0726")
-	)
-	(wire
-		(pts
 			(xy 93.98 39.37) (xy 93.98 41.91)
 		)
 		(stroke
@@ -3869,17 +3652,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 100.33) (xy 16.51 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "212dd844-25b9-4747-a3d0-34ece8c0afe6")
-	)
-	(wire
-		(pts
-			(xy 184.15 48.26) (xy 198.12 48.26)
+			(xy 177.8 48.26) (xy 198.12 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3919,16 +3692,6 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 88.9) (xy 16.51 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cf52c16-3df1-425a-9028-f3e7a6e30615")
-	)
-	(wire
-		(pts
 			(xy 22.86 160.02) (xy 36.83 160.02)
 		)
 		(stroke
@@ -3946,26 +3709,6 @@
 			(type default)
 		)
 		(uuid "2eb8b974-a9cf-47ff-8247-690aa51b4790")
-	)
-	(wire
-		(pts
-			(xy 49.53 97.79) (xy 52.07 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30877cb0-6ea6-400c-af45-970956a71001")
-	)
-	(wire
-		(pts
-			(xy 16.51 106.68) (xy 52.07 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32574467-6baf-4e8c-9702-b0a04c27f178")
 	)
 	(wire
 		(pts
@@ -3996,26 +3739,6 @@
 			(type default)
 		)
 		(uuid "3697d183-3c67-408f-a91f-d8d588c88ea4")
-	)
-	(wire
-		(pts
-			(xy 233.68 83.82) (xy 254 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3723d668-1396-4e84-ba2b-cc502005ca4b")
-	)
-	(wire
-		(pts
-			(xy 233.68 101.6) (xy 254 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38c56276-fcca-4412-bb39-0c387eac2ee3")
 	)
 	(wire
 		(pts
@@ -4080,16 +3803,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 81.28) (xy 254 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fc65f1e-f34c-4368-bff2-2519f45f8f88")
-	)
-	(wire
-		(pts
 			(xy 93.98 52.07) (xy 93.98 54.61)
 		)
 		(stroke
@@ -4120,16 +3833,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 88.9) (xy 58.42 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49701003-b8e9-427b-bfe7-0a6e988b2ee8")
-	)
-	(wire
-		(pts
 			(xy 88.9 36.83) (xy 88.9 39.37)
 		)
 		(stroke
@@ -4137,16 +3840,6 @@
 			(type default)
 		)
 		(uuid "4f108750-add0-46d6-82c7-e3c4dbc4e341")
-	)
-	(wire
-		(pts
-			(xy 233.68 86.36) (xy 254 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52a86cf7-eb87-48af-b9a2-d5afb37eac9d")
 	)
 	(wire
 		(pts
@@ -4270,6 +3963,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 106.68) (xy 38.1 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ce6dfe1-d1c5-4ca5-bab1-3a0bb6f2ef00")
+	)
+	(wire
+		(pts
 			(xy 99.06 147.32) (xy 104.14 147.32)
 		)
 		(stroke
@@ -4277,16 +3980,6 @@
 			(type default)
 		)
 		(uuid "6cf20cb4-4403-40ba-aa85-7b55549e44e3")
-	)
-	(wire
-		(pts
-			(xy 49.53 100.33) (xy 52.07 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70734cb3-b0d9-4b83-9e78-a3281693c6e4")
 	)
 	(polyline
 		(pts
@@ -4318,16 +4011,6 @@
 			(type default)
 		)
 		(uuid "7600bd3e-b2c6-4192-be97-996e7c57b02c")
-	)
-	(wire
-		(pts
-			(xy 233.68 99.06) (xy 254 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77e53900-752f-4533-a88d-d405d58b5899")
 	)
 	(wire
 		(pts
@@ -4401,16 +4084,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 92.71) (xy 154.94 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85b7b9b3-1c84-484f-b9a4-a30e9413c925")
-	)
-	(wire
-		(pts
 			(xy 50.8 160.02) (xy 50.8 157.48)
 		)
 		(stroke
@@ -4431,16 +4104,6 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 97.79) (xy 19.05 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f77a3c7-fb3c-422b-b699-d4a70c5658fa")
-	)
-	(wire
-		(pts
 			(xy 99.06 134.62) (xy 99.06 147.32)
 		)
 		(stroke
@@ -4451,17 +4114,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 88.9) (xy 52.07 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "989e3f8e-0260-438b-a57b-e70b7f5a6560")
-	)
-	(wire
-		(pts
-			(xy 86.36 88.9) (xy 88.9 88.9)
+			(xy 78.74 88.9) (xy 93.98 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4621,6 +4274,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 88.9) (xy 38.1 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af6702d7-28b7-4f3d-b316-6b813ee698f6")
+	)
+	(wire
+		(pts
 			(xy 215.9 139.7) (xy 218.44 139.7)
 		)
 		(stroke
@@ -4651,7 +4314,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 92.71) (xy 163.83 92.71)
+			(xy 147.32 92.71) (xy 163.83 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4721,16 +4384,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 100.33) (xy 52.07 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf7ba2c2-b463-4584-90cc-4700e9df45fd")
-	)
-	(wire
-		(pts
 			(xy 58.42 106.68) (xy 58.42 109.22)
 		)
 		(stroke
@@ -4768,16 +4421,6 @@
 			(type default)
 		)
 		(uuid "c6b1339f-0ef0-408c-b06e-ba8dfa8bb6f6")
-	)
-	(wire
-		(pts
-			(xy 78.74 88.9) (xy 86.36 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c89238b5-1a1b-4efb-a601-d1670f77b46a")
 	)
 	(wire
 		(pts
@@ -4911,23 +4554,13 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 88.9) (xy 52.07 97.79)
+			(xy 38.1 106.68) (xy 38.1 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "de482b68-297d-45b5-a35c-9515a89da8f7")
-	)
-	(wire
-		(pts
-			(xy 52.07 106.68) (xy 58.42 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e20bb012-3a6b-4b83-ac72-6e7169da217c")
+		(uuid "e0121ff5-7eb0-4fa3-87f4-d3af22d771c3")
 	)
 	(wire
 		(pts
@@ -5052,6 +4685,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 88.9) (xy 38.1 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f628162f-340d-44e2-bb44-210e873c360a")
+	)
+	(wire
+		(pts
 			(xy 137.16 49.53) (xy 137.16 52.07)
 		)
 		(stroke
@@ -5059,16 +4702,6 @@
 			(type default)
 		)
 		(uuid "fbb51a07-c865-4eb2-b23e-473fbefc4b2a")
-	)
-	(wire
-		(pts
-			(xy 86.36 86.36) (xy 86.36 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc6b91da-72a2-4704-bd8d-bfb1d757986b")
 	)
 	(wire
 		(pts
@@ -5150,6 +4783,16 @@
 		)
 		(uuid "7e29446c-d9bf-40f6-8a2e-529adb7a263b")
 	)
+	(label "NRST"
+		(at 93.98 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "84353b65-c46a-4656-b1a9-ef12b632e2b0")
+	)
 	(label "OSC_8M_IN"
 		(at 139.7 134.62 180)
 		(effects
@@ -5190,6 +4833,16 @@
 		)
 		(uuid "e7bd0756-20a6-4c38-8a47-cdd6be445f43")
 	)
+	(label "NRST"
+		(at 177.8 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e992739b-5f68-4eaa-8d71-a5243ced4a98")
+	)
 	(label "BOOT0"
 		(at 163.83 92.71 180)
 		(effects
@@ -5199,17 +4852,6 @@
 			(justify right bottom)
 		)
 		(uuid "f1d3616c-cd36-4bf3-987a-a05e68e87f06")
-	)
-	(hierarchical_label "JTDO{slash}TRACESWO"
-		(shape output)
-		(at 254 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "32e096ec-c3cc-41d9-8039-769a05f7efc6")
 	)
 	(hierarchical_label "I2C1_SCL"
 		(shape bidirectional)
@@ -5222,17 +4864,6 @@
 		)
 		(uuid "3691cd6e-8c2d-4928-b3cf-fed4b8313dc1")
 	)
-	(hierarchical_label "NRST"
-		(shape input)
-		(at 88.9 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "38a5aa66-4d72-495c-b3f5-19222a3bb2bb")
-	)
 	(hierarchical_label "USB_DETECT"
 		(shape input)
 		(at 254 71.12 0)
@@ -5244,17 +4875,6 @@
 		)
 		(uuid "3a998bcc-b513-4c17-b77b-bbd5c40fbf07")
 	)
-	(hierarchical_label "JTMS{slash}SWDIO"
-		(shape input)
-		(at 254 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6661b05d-7978-4dad-b7e1-677c90bcc1e1")
-	)
 	(hierarchical_label "ALS_INT"
 		(shape input)
 		(at 254 114.3 0)
@@ -5265,39 +4885,6 @@
 			(justify left)
 		)
 		(uuid "763c2c1a-0cb1-4e5e-92ed-430ade062f8d")
-	)
-	(hierarchical_label "JTCK{slash}SWCLK"
-		(shape input)
-		(at 254 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "87dfc695-7ac5-4edf-b94c-51f38499dc24")
-	)
-	(hierarchical_label "~{JTRST}"
-		(shape input)
-		(at 254 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "94e9f857-8880-42f9-a143-7a33abfc55c3")
-	)
-	(hierarchical_label "NRST"
-		(shape input)
-		(at 184.15 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "989830fb-2617-4029-93cf-78251836beff")
 	)
 	(hierarchical_label "I2C1_SDA"
 		(shape bidirectional)
@@ -5364,17 +4951,6 @@
 			(justify left)
 		)
 		(uuid "f00507e2-3faa-4e90-aff3-42ff4e608f5e")
-	)
-	(hierarchical_label "JTDI"
-		(shape input)
-		(at 254 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f58964a6-5b7e-4d4f-b3c3-82e9e8b4d188")
 	)
 	(hierarchical_label "~{LED_RST}"
 		(shape output)
@@ -6060,7 +5636,7 @@
 				)
 			)
 		)
-		(property "Package" "CAS-120TA"
+		(property "Package" "Nidec_Copal_CAS-120A"
 			(at 119.38 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6477,129 +6053,6 @@
 			(project "central-unit-main"
 				(path "/baa8ab85-8b75-4cee-ab91-40606360b161/cc98b7f7-24e9-4fde-9df7-fd8cf7d5841a"
 					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 154.94 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1a778efd-976c-4d75-967e-3a3aff8bae82")
-		(property "Reference" "TP2"
-			(at 154.94 85.09 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 157.48 88.1379 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
-			(at 160.02 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "PC TEST POINT MINIATURE BLACK"
-			(at 154.94 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CREATOR" ""
-			(at 154.94 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 154.94 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5001"
-			(at 154.94 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "5001"
-			(at 154.94 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9e9f89f3-b9d1-44e8-b43f-8969eb1f606d")
-		)
-		(instances
-			(project "central-unit-main"
-				(path "/baa8ab85-8b75-4cee-ab91-40606360b161/cc98b7f7-24e9-4fde-9df7-fd8cf7d5841a"
-					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -8447,129 +7900,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 86.36 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "72c90005-4253-4a83-9fef-6629e8c2b074")
-		(property "Reference" "TP1"
-			(at 86.36 81.28 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 88.9 84.3279 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
-			(at 91.44 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "PC TEST POINT MINIATURE BLACK"
-			(at 86.36 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CREATOR" ""
-			(at 86.36 86.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 86.36 86.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5001"
-			(at 86.36 86.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "5001"
-			(at 86.36 86.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "756832c5-8719-433e-9576-70673f32fe63")
-		)
-		(instances
-			(project "central-unit-main"
-				(path "/baa8ab85-8b75-4cee-ab91-40606360b161/cc98b7f7-24e9-4fde-9df7-fd8cf7d5841a"
-					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 205.74 31.75 0)
 		(unit 1)
@@ -9621,6 +8951,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 38.1 99.06 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a47318f5-11df-47b9-a2b1-5d918809517d")
+		(property "Reference" "SW2"
+			(at 36.83 97.7899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 36.83 100.3299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS647_Sx50"
+			(at 43.18 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 38.1 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PTS647SN50SMTR2 LFS"
+			(at 38.1 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SW_SPST_PTS647_Sx50"
+			(at 38.1 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2d44b04d-6ab9-42ce-9e28-9d0c430ffd59")
+		)
+		(pin "1"
+			(uuid "67099d3c-caea-482c-a696-637aeebae916")
+		)
+		(instances
+			(project "central-unit-main"
+				(path "/baa8ab85-8b75-4cee-ab91-40606360b161/cc98b7f7-24e9-4fde-9df7-fd8cf7d5841a"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 93.98 54.61 0)
 		(unit 1)
@@ -9693,222 +9127,6 @@
 			(project "central-unit-main"
 				(path "/baa8ab85-8b75-4cee-ab91-40606360b161/cc98b7f7-24e9-4fde-9df7-fd8cf7d5841a"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "1825910-6:1825910-6")
-		(at 49.53 97.79 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c9d143d3-1ffa-4e05-93f0-23f11fb38f1d")
-		(property "Reference" "S1"
-			(at 35.56 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1825910-6"
-			(at 35.56 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "1825910-6:18259106"
-			(at 22.86 192.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1308111-1_SWITCHES_CORE_PROGRAM_CATALOG&DocType=Catalog%20Section&DocLang=English&PartCntxt=1825910-6&DocFormat=pdf"
-			(at 22.86 292.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "SWITCH TACTILE SPST-NO 0.05A 24V"
-			(at 49.53 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "5.3"
-			(at 22.86 492.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "TE Connectivity"
-			(at 22.86 592.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "1825910-6"
-			(at 22.86 692.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "650-1825910-6"
-			(at 22.86 792.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/1825910-6?qs=A6cQTCBcXncisYDS1KbpGA%3D%3D"
-			(at 22.86 892.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "1825910-6"
-			(at 22.86 992.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/1825910-6/te-connectivity?utm_currency=USD&region=europe"
-			(at 22.86 1092.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "CREATOR" ""
-			(at 49.53 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 49.53 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "1825910-6"
-			(at 49.53 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "1825910-6"
-			(at 49.53 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "a34c465d-be2b-4d69-8583-3cb933013bae")
-		)
-		(pin "3"
-			(uuid "d5afe905-d3bc-49d1-b836-1c976eb34697")
-		)
-		(pin "2"
-			(uuid "cdb9ecb4-dfdb-4c4d-8207-12a5ac55b767")
-		)
-		(pin "1"
-			(uuid "fad14a65-be43-4240-9326-61541c75b5bf")
-		)
-		(instances
-			(project "central-unit-main"
-				(path "/baa8ab85-8b75-4cee-ab91-40606360b161/cc98b7f7-24e9-4fde-9df7-fd8cf7d5841a"
-					(reference "S1")
 					(unit 1)
 				)
 			)
