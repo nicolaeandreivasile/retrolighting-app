@@ -1,148 +1,148 @@
 ** Drc report for central-unit-main.kicad_pcb **
-** Created on 2026-12-11T13:03:20 **
+** Created on 2026-12-12T11:14:15 **
 ** Report includes: Errors, Warnings **
 
 ** Found 40 DRC violations **
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
-    @(73.2500 mm, 55.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
-    @(83.5625 mm, 78.7500 mm): Pad 8 [GND] of U5 on F.Cu
+    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(149.4500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
-    @(73.2500 mm, 55.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
-    @(85.5500 mm, 77.4500 mm): PTH pad 17 [GND] of U5
+    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(150.5500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
-    @(73.2500 mm, 55.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
-    @(85.5500 mm, 78.5500 mm): PTH pad 17 [GND] of U5
+    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(150.5500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
-    @(73.2500 mm, 55.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
-    @(84.4500 mm, 78.5500 mm): PTH pad 17 [GND] of U5
+    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(148.5625 mm, 68.7500 mm): Pad 8 [GND] of U5 on F.Cu
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
-    @(73.2500 mm, 55.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
-    @(84.1250 mm, 134.3500 mm): Pad 1 [GND] of IC1 on F.Cu
+    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(149.1250 mm, 124.3500 mm): Pad 1 [GND] of IC1 on F.Cu
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(85.5500 mm, 77.4500 mm): PTH pad 17 [GND] of U5
+    @(149.4500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(84.4500 mm, 77.4500 mm): PTH pad 17 [GND] of U5
+    @(150.5500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(85.5500 mm, 78.5500 mm): PTH pad 17 [GND] of U5
+    @(149.4500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(84.4500 mm, 78.5500 mm): PTH pad 17 [GND] of U5
+    @(150.5500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(91.5750 mm, 93.0000 mm): PTH pad 11 [GND] of U2
+    @(156.5750 mm, 83.0000 mm): PTH pad 11 [GND] of U2
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(91.0000 mm, 93.9500 mm): PTH pad 11 [GND] of U2
+    @(156.0000 mm, 83.9500 mm): PTH pad 11 [GND] of U2
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(91.0000 mm, 92.0500 mm): PTH pad 11 [GND] of U2
+    @(156.0000 mm, 82.0500 mm): PTH pad 11 [GND] of U2
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(90.4250 mm, 93.0000 mm): PTH pad 11 [GND] of U2
+    @(155.4250 mm, 83.0000 mm): PTH pad 11 [GND] of U2
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1500 mm)
     Rule: Pad Size; error
-    @(85.5500 mm, 77.4500 mm): PTH pad 17 [GND] of U5
+    @(149.4500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1500 mm)
     Rule: Pad Size; error
-    @(84.4500 mm, 77.4500 mm): PTH pad 17 [GND] of U5
+    @(150.5500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1500 mm)
     Rule: Pad Size; error
-    @(85.5500 mm, 78.5500 mm): PTH pad 17 [GND] of U5
+    @(149.4500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1500 mm)
     Rule: Pad Size; error
-    @(84.4500 mm, 78.5500 mm): PTH pad 17 [GND] of U5
+    @(150.5500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(89.3200 mm, 57.8500 mm): PTH pad SH1 [GND] of J2
+    @(154.3200 mm, 42.9750 mm): PTH pad SH1 [GND] of J2
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(80.6800 mm, 57.8500 mm): PTH pad SH2 [GND] of J2
+    @(145.6800 mm, 42.9750 mm): PTH pad SH2 [GND] of J2
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(89.3200 mm, 61.8500 mm): PTH pad SH3 [GND] of J2
+    @(154.3200 mm, 46.9750 mm): PTH pad SH3 [GND] of J2
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(80.6800 mm, 61.8500 mm): PTH pad SH4 [GND] of J2
+    @(145.6800 mm, 46.9750 mm): PTH pad SH4 [GND] of J2
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1550 mm)
     Rule: Pad Size; error
-    @(91.5750 mm, 93.0000 mm): PTH pad 11 [GND] of U2
+    @(156.5750 mm, 83.0000 mm): PTH pad 11 [GND] of U2
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1550 mm)
     Rule: Pad Size; error
-    @(91.0000 mm, 93.9500 mm): PTH pad 11 [GND] of U2
+    @(156.0000 mm, 83.9500 mm): PTH pad 11 [GND] of U2
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1550 mm)
     Rule: Pad Size; error
-    @(91.0000 mm, 92.0500 mm): PTH pad 11 [GND] of U2
+    @(156.0000 mm, 82.0500 mm): PTH pad 11 [GND] of U2
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1550 mm)
     Rule: Pad Size; error
-    @(90.4250 mm, 93.0000 mm): PTH pad 11 [GND] of U2
+    @(155.4250 mm, 83.0000 mm): PTH pad 11 [GND] of U2
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0150 mm)
     Rule: Pad to Silkscreen; warning
-    @(82.6750 mm, 127.1250 mm): Segment of Y1 on F.Silkscreen
-    @(83.2500 mm, 128.0000 mm): Pad 2 [/MCU/OSC_32K_OUT] of Y1 on F.Cu
+    @(147.6750 mm, 117.1250 mm): Segment of Y1 on F.Silkscreen
+    @(145.7500 mm, 118.0000 mm): Pad 1 [/MCU/OSC_32K_IN] of Y1 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0150 mm)
     Rule: Pad to Silkscreen; warning
-    @(82.6750 mm, 127.1250 mm): Segment of Y1 on F.Silkscreen
-    @(80.7500 mm, 128.0000 mm): Pad 1 [/MCU/OSC_32K_IN] of Y1 on F.Cu
+    @(147.6750 mm, 117.1250 mm): Segment of Y1 on F.Silkscreen
+    @(148.2500 mm, 118.0000 mm): Pad 2 [/MCU/OSC_32K_OUT] of Y1 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0150 mm)
     Rule: Pad to Silkscreen; warning
-    @(82.6750 mm, 128.8750 mm): Segment of Y1 on F.Silkscreen
-    @(83.2500 mm, 128.0000 mm): Pad 2 [/MCU/OSC_32K_OUT] of Y1 on F.Cu
+    @(147.6750 mm, 118.8750 mm): Segment of Y1 on F.Silkscreen
+    @(145.7500 mm, 118.0000 mm): Pad 1 [/MCU/OSC_32K_IN] of Y1 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0150 mm)
     Rule: Pad to Silkscreen; warning
-    @(82.6750 mm, 128.8750 mm): Segment of Y1 on F.Silkscreen
-    @(80.7500 mm, 128.0000 mm): Pad 1 [/MCU/OSC_32K_IN] of Y1 on F.Cu
+    @(147.6750 mm, 118.8750 mm): Segment of Y1 on F.Silkscreen
+    @(148.2500 mm, 118.0000 mm): Pad 2 [/MCU/OSC_32K_OUT] of Y1 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1150 mm)
     Rule: Pad to Silkscreen; warning
-    @(84.4000 mm, 140.6000 mm): Segment of U6 on F.Silkscreen
-    @(84.2375 mm, 140.2500 mm): Pad 4 [/MCU/I2C1_SDA] of U6 on F.Cu
+    @(149.4000 mm, 130.6000 mm): Segment of U6 on F.Silkscreen
+    @(149.2375 mm, 130.2500 mm): Pad 4 [/MCU/I2C1_SDA] of U6 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1150 mm)
     Rule: Pad to Silkscreen; warning
-    @(85.6000 mm, 140.6000 mm): Segment of U6 on F.Silkscreen
-    @(85.7625 mm, 140.2500 mm): Pad 7 [GND] of U6 on F.Cu
+    @(150.6000 mm, 130.6000 mm): Segment of U6 on F.Silkscreen
+    @(150.7625 mm, 130.2500 mm): Pad 7 [GND] of U6 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
     Rule: Pad to Silkscreen; warning
-    @(83.9000 mm, 138.9000 mm): Segment of U6 on F.Silkscreen
-    @(84.2375 mm, 138.7500 mm): Pad 1 [/MCU/I2C1_SCL] of U6 on F.Cu
+    @(148.9000 mm, 128.9000 mm): Segment of U6 on F.Silkscreen
+    @(149.2375 mm, 128.7500 mm): Pad 1 [/MCU/I2C1_SCL] of U6 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
     Rule: Pad to Silkscreen; warning
-    @(83.9000 mm, 140.1000 mm): Segment of U6 on F.Silkscreen
-    @(84.2375 mm, 140.2500 mm): Pad 4 [/MCU/I2C1_SDA] of U6 on F.Cu
+    @(148.9000 mm, 130.1000 mm): Segment of U6 on F.Silkscreen
+    @(149.2375 mm, 130.2500 mm): Pad 4 [/MCU/I2C1_SDA] of U6 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
     Rule: Pad to Silkscreen; warning
-    @(83.9000 mm, 140.6000 mm): Segment of U6 on F.Silkscreen
-    @(84.2375 mm, 140.2500 mm): Pad 4 [/MCU/I2C1_SDA] of U6 on F.Cu
+    @(148.9000 mm, 130.6000 mm): Segment of U6 on F.Silkscreen
+    @(149.2375 mm, 130.2500 mm): Pad 4 [/MCU/I2C1_SDA] of U6 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1150 mm)
     Rule: Pad to Silkscreen; warning
-    @(84.4000 mm, 138.4000 mm): Segment of U6 on F.Silkscreen
-    @(84.2375 mm, 138.7500 mm): Pad 1 [/MCU/I2C1_SCL] of U6 on F.Cu
+    @(149.4000 mm, 128.4000 mm): Segment of U6 on F.Silkscreen
+    @(149.2375 mm, 128.7500 mm): Pad 1 [/MCU/I2C1_SCL] of U6 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1150 mm)
     Rule: Pad to Silkscreen; warning
-    @(85.6000 mm, 138.4000 mm): Segment of U6 on F.Silkscreen
-    @(85.7625 mm, 138.7500 mm): Pad 10 [Net-(U6-Vdd)] of U6 on F.Cu
+    @(150.6000 mm, 128.4000 mm): Segment of U6 on F.Silkscreen
+    @(150.7625 mm, 128.7500 mm): Pad 10 [Net-(U6-Vdd)] of U6 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
     Rule: Pad to Silkscreen; warning
-    @(86.1000 mm, 138.4000 mm): Segment of U6 on F.Silkscreen
-    @(85.7625 mm, 138.7500 mm): Pad 10 [Net-(U6-Vdd)] of U6 on F.Cu
+    @(151.1000 mm, 128.4000 mm): Segment of U6 on F.Silkscreen
+    @(150.7625 mm, 128.7500 mm): Pad 10 [Net-(U6-Vdd)] of U6 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
     Rule: Pad to Silkscreen; warning
-    @(86.1000 mm, 138.9000 mm): Segment of U6 on F.Silkscreen
-    @(85.7625 mm, 138.7500 mm): Pad 10 [Net-(U6-Vdd)] of U6 on F.Cu
+    @(151.1000 mm, 128.9000 mm): Segment of U6 on F.Silkscreen
+    @(150.7625 mm, 128.7500 mm): Pad 10 [Net-(U6-Vdd)] of U6 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0900 mm)
     Rule: Pad to Silkscreen; warning
-    @(86.1000 mm, 140.1000 mm): Segment of U6 on F.Silkscreen
-    @(85.7625 mm, 140.2500 mm): Pad 7 [GND] of U6 on F.Cu
+    @(151.1000 mm, 130.1000 mm): Segment of U6 on F.Silkscreen
+    @(150.7625 mm, 130.2500 mm): Pad 7 [GND] of U6 on F.Cu
 [silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1150 mm)
     Rule: Pad to Silkscreen; warning
-    @(86.1000 mm, 140.6000 mm): Segment of U6 on F.Silkscreen
-    @(85.7625 mm, 140.2500 mm): Pad 7 [GND] of U6 on F.Cu
+    @(151.1000 mm, 130.6000 mm): Segment of U6 on F.Silkscreen
+    @(150.7625 mm, 130.2500 mm): Pad 7 [GND] of U6 on F.Cu
 
 ** Found 0 unconnected pads **
 

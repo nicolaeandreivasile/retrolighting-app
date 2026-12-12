@@ -2267,7 +2267,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "082dc37c-c941-43ee-bf12-62522f3c613e")
-		(property "Reference" "R26"
+		(property "Reference" "R28"
 			(at 33.02 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2278,7 +2278,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K/0.1W/1%/R0603"
+		(property "Value" "4.7K/0.1W/1%/R0603"
 			(at 33.02 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2375,7 +2375,7 @@
 		(instances
 			(project "central-unit-main"
 				(path "/baa8ab85-8b75-4cee-ab91-40606360b161/0410dc45-afd5-4f5e-a494-fd10c8b08848"
-					(reference "R26")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -2471,7 +2471,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5be71b63-e4a9-4676-aa9e-90c8f51c1cf2")
-		(property "Reference" "R23"
+		(property "Reference" "R25"
 			(at 100.33 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2556,7 +2556,7 @@
 		(instances
 			(project "central-unit-main"
 				(path "/baa8ab85-8b75-4cee-ab91-40606360b161/0410dc45-afd5-4f5e-a494-fd10c8b08848"
-					(reference "R23")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -3675,7 +3675,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d790b6a7-055d-4367-b5b7-18f78d60c222")
-		(property "Reference" "R25"
+		(property "Reference" "R27"
 			(at 30.48 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3686,7 +3686,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K/0.1W/1%/R0603"
+		(property "Value" "4.7K/0.1W/1%/R0603"
 			(at 30.48 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3783,7 +3783,7 @@
 		(instances
 			(project "central-unit-main"
 				(path "/baa8ab85-8b75-4cee-ab91-40606360b161/0410dc45-afd5-4f5e-a494-fd10c8b08848"
-					(reference "R25")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -3878,7 +3878,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9838ad5-2763-4327-ab60-d632a94d132e")
-		(property "Reference" "R24"
+		(property "Reference" "R26"
 			(at 123.19 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3962,7 +3962,7 @@
 		(instances
 			(project "central-unit-main"
 				(path "/baa8ab85-8b75-4cee-ab91-40606360b161/0410dc45-afd5-4f5e-a494-fd10c8b08848"
-					(reference "R24")
+					(reference "R26")
 					(unit 1)
 				)
 			)
