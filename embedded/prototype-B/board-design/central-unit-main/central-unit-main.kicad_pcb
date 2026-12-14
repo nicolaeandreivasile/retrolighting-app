@@ -417,7 +417,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF/16V/10%/C0603"
+		(property "Value" "22uF/16V/20%/C0603"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "b1b70dbc-771e-42e2-9516-3f4fb1f60bbe")
@@ -439,7 +439,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 10UF 10% 16V X5R 0603"
+		(property "Description" "CAP CER 22UF 20% 16V X5R 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -554,7 +554,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX5R7BB106"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17278,7 +17278,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF/16V/10%/C0603"
+		(property "Value" "22uF/16V/20%/C0603"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "2862a613-d0ad-41fe-8f00-0bd5155adc5e")
@@ -17300,7 +17300,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 10UF 10% 16V X5R 0603"
+		(property "Description" "CAP CER 22UF 20% 16V X5R 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17415,7 +17415,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX5R7BB106"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28752,31 +28752,31 @@
 		(uuid "f4b9811a-74d0-4eb9-b3a0-66d9362e6a6e")
 	)
 	(segment
-		(start 143.5875 77)
-		(end 143.5875 79)
+		(start 145.4125 81)
+		(end 145.4125 79)
 		(width 0.254)
 		(locked yes)
 		(layer "F.Cu")
-		(net "Net-(U3-HTH)")
-		(uuid "1d0d4ff7-db10-44e6-a3f5-3df81746a5ef")
+		(net "Net-(U3-LTH)")
+		(uuid "3c862c51-2d8e-4bbf-ae90-68526a544cab")
 	)
 	(segment
-		(start 143.5875 79)
-		(end 144.537501 78.049999)
+		(start 147.13475 79.950001)
+		(end 146.462499 79.950001)
 		(width 0.254)
 		(locked yes)
 		(layer "F.Cu")
-		(net "Net-(U3-HTH)")
-		(uuid "63362a1b-6669-497d-8da4-9f0d1be6a718")
+		(net "Net-(U3-LTH)")
+		(uuid "b2b2ca1e-952a-457a-9957-71cfee97aa72")
 	)
 	(segment
-		(start 144.537501 78.049999)
-		(end 147.13475 78.049999)
+		(start 146.462499 79.950001)
+		(end 145.4125 81)
 		(width 0.254)
 		(locked yes)
 		(layer "F.Cu")
-		(net "Net-(U3-HTH)")
-		(uuid "b8b71b28-fd8b-4018-9796-436aea723e7f")
+		(net "Net-(U3-LTH)")
+		(uuid "e51812a8-ae83-4592-8ab4-311b615949b6")
 	)
 	(segment
 		(start 142 102.1375)
@@ -31060,31 +31060,31 @@
 		(uuid "d3edf886-3aa8-4d58-bd01-2ff2cc168116")
 	)
 	(segment
-		(start 145.4125 81)
-		(end 145.4125 79)
+		(start 143.5875 77)
+		(end 143.5875 79)
 		(width 0.254)
 		(locked yes)
 		(layer "F.Cu")
-		(net "Net-(U3-LTH)")
-		(uuid "3c862c51-2d8e-4bbf-ae90-68526a544cab")
+		(net "Net-(U3-HTH)")
+		(uuid "1d0d4ff7-db10-44e6-a3f5-3df81746a5ef")
 	)
 	(segment
-		(start 147.13475 79.950001)
-		(end 146.462499 79.950001)
+		(start 143.5875 79)
+		(end 144.537501 78.049999)
 		(width 0.254)
 		(locked yes)
 		(layer "F.Cu")
-		(net "Net-(U3-LTH)")
-		(uuid "b2b2ca1e-952a-457a-9957-71cfee97aa72")
+		(net "Net-(U3-HTH)")
+		(uuid "63362a1b-6669-497d-8da4-9f0d1be6a718")
 	)
 	(segment
-		(start 146.462499 79.950001)
-		(end 145.4125 81)
+		(start 144.537501 78.049999)
+		(end 147.13475 78.049999)
 		(width 0.254)
 		(locked yes)
 		(layer "F.Cu")
-		(net "Net-(U3-LTH)")
-		(uuid "e51812a8-ae83-4592-8ab4-311b615949b6")
+		(net "Net-(U3-HTH)")
+		(uuid "b8b71b28-fd8b-4018-9796-436aea723e7f")
 	)
 	(segment
 		(start 149.25 83)

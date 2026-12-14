@@ -3266,7 +3266,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF/16V/10%/C0603"
+		(property "Value" "22uF/16V/20%/C0603"
 			(at 140.97 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3299,7 +3299,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 10UF 10% 16V X5R 0603"
+		(property "Description" "CAP CER 22UF 20% 16V X5R 0603"
 			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3398,7 +3398,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX5R7BB106"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 139.7 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -4871,7 +4871,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF/16V/10%/C0603"
+		(property "Value" "22uF/16V/20%/C0603"
 			(at 223.52 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4904,7 +4904,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 10UF 10% 16V X5R 0603"
+		(property "Description" "CAP CER 22UF 20% 16V X5R 0603"
 			(at 222.25 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5003,7 +5003,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX5R7BB106"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 222.25 115.57 90)
 			(hide yes)
 			(show_name no)
