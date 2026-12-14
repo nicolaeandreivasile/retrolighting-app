@@ -1,20 +1,8 @@
 ** Drc report for central-unit-main.kicad_pcb **
-** Created on 2026-12-12T11:14:15 **
+** Created on 2026-12-14T16:23:14 **
 ** Report includes: Errors, Warnings **
 
 ** Found 40 DRC violations **
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
-    @(149.4500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
-    @(150.5500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
-    @(150.5500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
@@ -22,19 +10,31 @@
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(150.5500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(150.5500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
+    @(149.4500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(138.2500 mm, 40.2500 mm): Zone [GND] on F.Cu and B.Cu, priority 0
     @(149.1250 mm, 124.3500 mm): Pad 1 [GND] of IC1 on F.Cu
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(149.4500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
-[drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
-    Rule: Pad Size; error
-    @(150.5500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
+    @(150.5500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
     @(149.4500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
-    @(150.5500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
+    @(150.5500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
+[drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
+    Rule: Pad Size; error
+    @(149.4500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
 [drill_out_of_range]: Hole size out of range (rule 'Pad Size' min hole 0.5000 mm; actual 0.2000 mm)
     Rule: Pad Size; error
     @(156.5750 mm, 83.0000 mm): PTH pad 11 [GND] of U2
@@ -49,16 +49,16 @@
     @(155.4250 mm, 83.0000 mm): PTH pad 11 [GND] of U2
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1500 mm)
     Rule: Pad Size; error
-    @(149.4500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
-[annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1500 mm)
-    Rule: Pad Size; error
-    @(150.5500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
+    @(150.5500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1500 mm)
     Rule: Pad Size; error
     @(149.4500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1500 mm)
     Rule: Pad Size; error
-    @(150.5500 mm, 67.4500 mm): PTH pad 17 [GND] of U5
+    @(150.5500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
+[annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.1500 mm)
+    Rule: Pad Size; error
+    @(149.4500 mm, 68.5500 mm): PTH pad 17 [GND] of U5
 [annular_width]: Annular width (rule 'Pad Size' min annular width 0.2500 mm; actual 0.2000 mm)
     Rule: Pad Size; error
     @(154.3200 mm, 42.9750 mm): PTH pad SH1 [GND] of J2

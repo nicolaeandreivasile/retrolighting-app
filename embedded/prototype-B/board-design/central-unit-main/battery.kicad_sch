@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Retrolight")
-		(date "2026-08-16")
+		(date "2026-12-14")
 		(rev "B")
 		(comment 1 "Author: Nicolae-Andrei Prodan")
 	)
@@ -2098,8 +2098,8 @@
 		)
 	)
 	(rectangle
-		(start 139.7 80.01)
-		(end 177.8 120.65)
+		(start 147.32 80.01)
+		(end 185.42 120.65)
 		(stroke
 			(width 0)
 			(type dash)
@@ -2149,7 +2149,7 @@
 	)
 	(text "Reverse polarity circuit"
 		(exclude_from_sim no)
-		(at 176.53 81.28 0)
+		(at 184.15 81.28 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -2170,6 +2170,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1984e7e9-a061-4fd3-9a37-e4759010bf34")
+	)
+	(junction
+		(at 139.7 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "385d69c9-dbd4-451d-9421-0d500ff8744c")
 	)
 	(junction
 		(at 222.25 78.74)
@@ -2202,16 +2208,10 @@
 		(uuid "6ae123b4-de13-4659-bb93-44bd258564fb")
 	)
 	(junction
-		(at 166.37 86.36)
+		(at 173.99 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6bea61a9-9fd7-4b6a-96fe-671c5641f21c")
-	)
-	(junction
-		(at 182.88 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7610a047-ff84-4420-89d2-bfd601d17476")
 	)
 	(junction
 		(at 124.46 121.92)
@@ -2220,10 +2220,16 @@
 		(uuid "7ebabcb1-0a3b-49fa-b0dd-96e5b8eab95e")
 	)
 	(junction
-		(at 143.51 101.6)
+		(at 151.13 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8dbf7b77-7755-4946-b941-0b073913e8f5")
+	)
+	(junction
+		(at 139.7 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91aa5c75-0120-4207-851e-8cbda2ccf114")
 	)
 	(junction
 		(at 194.31 127)
@@ -2232,7 +2238,7 @@
 		(uuid "9e3705ff-f119-4dc7-8a3e-f355108998be")
 	)
 	(junction
-		(at 143.51 86.36)
+		(at 151.13 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0a38006-26c8-4e04-bf89-cd0e3857bc74")
@@ -2244,19 +2250,25 @@
 		(uuid "b299ddbb-5305-4028-a5cd-a6122a2f7907")
 	)
 	(junction
+		(at 151.13 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b42e0004-fe12-4036-a59f-1308ac5a5083")
+	)
+	(junction
 		(at 76.2 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c2e0573b-fadd-4f8c-940c-9de99524d651")
 	)
 	(junction
-		(at 175.26 104.14)
+		(at 182.88 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4c458ba-664f-4b67-9d03-ae1ea5ee4474")
 	)
 	(junction
-		(at 166.37 104.14)
+		(at 173.99 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7692321-d820-4ee2-b615-e2b9e15c6db4")
@@ -2268,22 +2280,10 @@
 		(uuid "d9545f8b-9423-4896-8da8-26fc7f96d420")
 	)
 	(junction
-		(at 182.88 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f72ce8a9-f7aa-459e-ae84-742b6f68f53e")
-	)
-	(junction
 		(at 58.42 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8b1c5ae-8272-4e2c-8733-fe458a737897")
-	)
-	(junction
-		(at 143.51 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd2b2645-8ad1-4fe5-86e6-fee86a290ad2")
 	)
 	(no_connect
 		(at 88.9 78.74)
@@ -2291,7 +2291,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 127) (xy 143.51 127)
+			(xy 101.6 127) (xy 139.7 127)
 		)
 		(stroke
 			(width 0)
@@ -2371,16 +2371,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 119.38) (xy 182.88 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25ad7930-7bac-47b1-ba20-4f7f7bdf4ae3")
-	)
-	(wire
-		(pts
 			(xy 81.28 127) (xy 83.82 127)
 		)
 		(stroke
@@ -2421,7 +2411,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 86.36) (xy 166.37 86.36)
+			(xy 151.13 86.36) (xy 173.99 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2441,7 +2431,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 101.6) (xy 156.21 93.98)
+			(xy 163.83 101.6) (xy 163.83 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2471,7 +2461,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 99.06) (xy 143.51 101.6)
+			(xy 151.13 99.06) (xy 151.13 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2491,7 +2481,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 86.36) (xy 175.26 86.36)
+			(xy 173.99 86.36) (xy 182.88 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2541,23 +2531,13 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 93.98) (xy 153.67 93.98)
+			(xy 158.75 93.98) (xy 161.29 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5aa0c936-6bb0-4bfb-b53d-bbf329c30dc5")
-	)
-	(wire
-		(pts
-			(xy 182.88 127) (xy 187.96 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c9fc917-2b7f-4d25-9b43-82f822daa8e7")
 	)
 	(wire
 		(pts
@@ -2601,7 +2581,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 86.36) (xy 143.51 86.36)
+			(xy 114.3 86.36) (xy 139.7 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2618,6 +2598,16 @@
 			(type default)
 		)
 		(uuid "676db322-70a0-4c14-b6fc-db9c742d20fc")
+	)
+	(wire
+		(pts
+			(xy 139.7 86.36) (xy 139.7 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a02fc8d-2d79-450b-8d13-6e4bde28bbec")
 	)
 	(wire
 		(pts
@@ -2651,13 +2641,23 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 104.14) (xy 182.88 104.14)
+			(xy 182.88 104.14) (xy 193.04 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6f7fbc52-dc12-473d-8ed0-8449fcb3ddd9")
+	)
+	(wire
+		(pts
+			(xy 151.13 127) (xy 187.96 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff00deb-ab86-4bf0-9c02-3f29ef14b99a")
 	)
 	(wire
 		(pts
@@ -2681,13 +2681,23 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 99.06) (xy 166.37 104.14)
+			(xy 173.99 99.06) (xy 173.99 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "74a35937-e2ca-47de-80ad-15a6a3819050")
+	)
+	(wire
+		(pts
+			(xy 139.7 119.38) (xy 139.7 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74a4ba90-0a99-412f-9c73-71a1436a11b0")
 	)
 	(wire
 		(pts
@@ -2751,13 +2761,13 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 104.14) (xy 193.04 104.14)
+			(xy 139.7 86.36) (xy 151.13 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9c64b0a8-e919-402c-9c11-2772513dd680")
+		(uuid "960147dd-2a8c-4eff-9266-d3bb0ab89e30")
 	)
 	(wire
 		(pts
@@ -2791,6 +2801,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 127) (xy 151.13 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abb6ebef-2374-4063-bcfc-f116340247a9")
+	)
+	(wire
+		(pts
 			(xy 101.6 127) (xy 86.36 127)
 		)
 		(stroke
@@ -2801,7 +2821,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 93.98) (xy 153.67 104.14)
+			(xy 161.29 93.98) (xy 161.29 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2811,7 +2831,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 86.36) (xy 175.26 90.17)
+			(xy 182.88 86.36) (xy 182.88 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2831,17 +2851,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 104.14) (xy 182.88 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b96d59ce-8384-4ae0-acf2-a4e2e7afbae2")
-	)
-	(wire
-		(pts
-			(xy 156.21 93.98) (xy 158.75 93.98)
+			(xy 163.83 93.98) (xy 166.37 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2871,7 +2881,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 101.6) (xy 143.51 111.76)
+			(xy 151.13 101.6) (xy 151.13 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2881,7 +2891,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 104.14) (xy 166.37 104.14)
+			(xy 161.29 104.14) (xy 173.99 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2911,17 +2921,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 127) (xy 182.88 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9c33111-628a-4354-ba81-04e3296cb2ad")
-	)
-	(wire
-		(pts
-			(xy 166.37 104.14) (xy 175.26 104.14)
+			(xy 173.99 104.14) (xy 182.88 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2991,7 +2991,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 119.38) (xy 143.51 127)
+			(xy 151.13 119.38) (xy 151.13 127)
 		)
 		(stroke
 			(width 0)
@@ -3041,7 +3041,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 88.9) (xy 143.51 86.36)
+			(xy 151.13 88.9) (xy 151.13 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3051,7 +3051,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 101.6) (xy 156.21 101.6)
+			(xy 151.13 101.6) (xy 163.83 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3071,7 +3071,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 86.36) (xy 166.37 88.9)
+			(xy 173.99 86.36) (xy 173.99 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3111,7 +3111,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 104.14) (xy 175.26 97.79)
+			(xy 182.88 104.14) (xy 182.88 97.79)
 		)
 		(stroke
 			(width 0)
@@ -3121,7 +3121,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 175.26 93.98 0)
+		(at 182.88 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3131,7 +3131,7 @@
 		(dnp no)
 		(uuid "079f98c0-8813-425a-93c9-347cfdbc0767")
 		(property "Reference" "R14"
-			(at 173.99 90.17 90)
+			(at 181.61 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3142,7 +3142,7 @@
 			)
 		)
 		(property "Value" "100K/0.1W/1%/R0603"
-			(at 173.99 97.79 90)
+			(at 181.61 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3153,7 +3153,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 173.482 93.98 90)
+			(at 181.102 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3164,7 +3164,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 93.98 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3175,7 +3175,7 @@
 			)
 		)
 		(property "Description" "RES 1.5K OHM 1% 1/10W 0603"
-			(at 175.26 93.98 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3186,7 +3186,7 @@
 			)
 		)
 		(property "CREATOR" ""
-			(at 175.26 93.98 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3197,7 +3197,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 175.26 93.98 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3207,8 +3207,8 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071K5L"
-			(at 175.26 93.98 0)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3219,7 +3219,7 @@
 			)
 		)
 		(property "Package" "0603 (1608 Metric)"
-			(at 175.26 93.98 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3246,7 +3246,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 182.88 115.57 0)
+		(at 139.7 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3256,7 +3256,7 @@
 		(dnp no)
 		(uuid "1711317c-259d-47bd-af8d-18a0d1cfd73b")
 		(property "Reference" "C25"
-			(at 184.15 120.65 90)
+			(at 140.97 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3266,8 +3266,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF/16V/10%/C0603"
-			(at 184.15 113.03 90)
+		(property "Value" "22uF/16V/20%/C0603"
+			(at 140.97 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3278,7 +3278,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 183.8452 119.38 0)
+			(at 140.6652 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3289,7 +3289,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 115.57 0)
+			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3299,8 +3299,8 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 10UF 10% 16V X5R 0603"
-			(at 182.88 115.57 0)
+		(property "Description" "CAP CER 22UF 20% 16V X5R 0603"
+			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3311,7 +3311,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 182.88 115.57 0)
+			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3322,7 +3322,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 182.88 115.57 0)
+			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3333,7 +3333,7 @@
 			)
 		)
 		(property "Sim.Library" ""
-			(at 182.88 115.57 0)
+			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3344,7 +3344,7 @@
 			)
 		)
 		(property "Sim.Name" ""
-			(at 182.88 115.57 0)
+			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3355,7 +3355,7 @@
 			)
 		)
 		(property "Sim.Params" ""
-			(at 182.88 115.57 0)
+			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3366,7 +3366,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 182.88 115.57 0)
+			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3377,7 +3377,7 @@
 			)
 		)
 		(property "CREATOR" ""
-			(at 182.88 115.57 90)
+			(at 139.7 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3388,7 +3388,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 182.88 115.57 90)
+			(at 139.7 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3398,8 +3398,8 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX5R7BB106"
-			(at 182.88 115.57 90)
+		(property "MPN" "CL10A226MO7JZNC"
+			(at 139.7 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3410,7 +3410,7 @@
 			)
 		)
 		(property "Package" "0603 (1608 Metric)"
-			(at 182.88 115.57 90)
+			(at 139.7 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4617,7 +4617,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:DMP3099L")
-		(at 146.05 93.98 180)
+		(at 153.67 93.98 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4627,7 +4627,7 @@
 		(dnp no)
 		(uuid "c11b0123-4dc8-47e5-8a5e-44d95e4279ec")
 		(property "Reference" "Q1"
-			(at 146.05 90.17 0)
+			(at 153.67 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4638,7 +4638,7 @@
 			)
 		)
 		(property "Value" "DMP510DL"
-			(at 146.05 97.79 0)
+			(at 153.67 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4649,7 +4649,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 140.97 92.075 0)
+			(at 148.59 92.075 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4662,7 +4662,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/part/view/DMP510DL"
-			(at 140.97 90.17 0)
+			(at 148.59 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +4674,7 @@
 			)
 		)
 		(property "Description" "P-Channel Enhancement Mode MOSFET"
-			(at 146.05 93.98 0)
+			(at 153.67 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4685,7 +4685,7 @@
 			)
 		)
 		(property "MPN" "DMP510DL-7"
-			(at 146.05 93.98 0)
+			(at 153.67 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4696,7 +4696,7 @@
 			)
 		)
 		(property "Package" "SOT-23"
-			(at 146.05 93.98 0)
+			(at 153.67 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4726,7 +4726,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 143.51 115.57 0)
+		(at 151.13 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4736,7 +4736,7 @@
 		(dnp no)
 		(uuid "c7937902-fa70-445b-92b4-01fa2b22619c")
 		(property "Reference" "R20"
-			(at 142.24 111.76 90)
+			(at 149.86 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4747,7 +4747,7 @@
 			)
 		)
 		(property "Value" "100K/0.1W/1%/R0603"
-			(at 142.24 119.38 90)
+			(at 149.86 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4758,7 +4758,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 141.732 115.57 90)
+			(at 149.352 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4769,7 +4769,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 115.57 0)
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4780,7 +4780,7 @@
 			)
 		)
 		(property "Description" "RES 1.5K OHM 1% 1/10W 0603"
-			(at 143.51 115.57 0)
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4791,7 +4791,7 @@
 			)
 		)
 		(property "CREATOR" ""
-			(at 143.51 115.57 0)
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4802,7 +4802,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 143.51 115.57 0)
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4812,8 +4812,8 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071K5L"
-			(at 143.51 115.57 0)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4824,7 +4824,7 @@
 			)
 		)
 		(property "Package" "0603 (1608 Metric)"
-			(at 143.51 115.57 0)
+			(at 151.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4871,7 +4871,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF/16V/10%/C0603"
+		(property "Value" "22uF/16V/20%/C0603"
 			(at 223.52 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4904,7 +4904,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 10UF 10% 16V X5R 0603"
+		(property "Description" "CAP CER 22UF 20% 16V X5R 0603"
 			(at 222.25 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5003,7 +5003,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX5R7BB106"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 222.25 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -5484,7 +5484,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:DMP3099L")
-		(at 163.83 93.98 0)
+		(at 171.45 93.98 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5495,7 +5495,7 @@
 		(dnp no)
 		(uuid "ec4e839b-8465-4398-96f7-d4aaab389cd3")
 		(property "Reference" "Q2"
-			(at 163.83 97.79 0)
+			(at 171.45 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5506,7 +5506,7 @@
 			)
 		)
 		(property "Value" "DMP3099L"
-			(at 163.83 90.17 0)
+			(at 171.45 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5517,7 +5517,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 168.91 92.075 0)
+			(at 176.53 92.075 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5530,7 +5530,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/part/view/DMP3099L"
-			(at 168.91 90.17 0)
+			(at 176.53 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5542,7 +5542,7 @@
 			)
 		)
 		(property "Description" "P-Channel Enhancement Mode MOSFET"
-			(at 163.83 93.98 0)
+			(at 171.45 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5553,7 +5553,7 @@
 			)
 		)
 		(property "MPN" "DMP3099L"
-			(at 163.83 93.98 0)
+			(at 171.45 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5564,7 +5564,7 @@
 			)
 		)
 		(property "Package" "SOT-23"
-			(at 163.83 93.98 0)
+			(at 171.45 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

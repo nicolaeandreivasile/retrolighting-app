@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Retrolight")
-		(date "2026-08-16")
+		(date "2026-12-14")
 		(rev "B")
 		(comment 1 "Author: Nicolae-Andrei Prodan")
 	)
@@ -2344,7 +2344,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0603FR-074K7L"
 			(at 31.75 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -3752,7 +3752,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0603FR-074K7L"
 			(at 29.21 173.99 90)
 			(hide yes)
 			(show_name no)
